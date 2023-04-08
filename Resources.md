@@ -1,5 +1,5 @@
 # C++
-[C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+[C++ Core Guidelines by Bjarne Stroustrup and Herb Sutter](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 
 # Game Development
 
